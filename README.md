@@ -28,5 +28,5 @@ You can replace it with any dataset of images and captions.
 ## ⚙️ Installation
 1. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/Image-Retrieval-CLIP-FAISS.git
-   cd Image-Retrieval-CLIP-FAISS
+   git clone https://github.com/vishnuofficial004-ui/Vision-Language-Model.git
+   cd Vision-Language-Model
